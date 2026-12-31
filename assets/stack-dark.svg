@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="306" viewBox="0 0 1000 306" role="img" aria-label="Production palette and technology stack">
+  <defs>
+    <linearGradient id="accent-stk-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="50%" stop-color="#14b8a6"/>
+      <stop offset="100%" stop-color="#818cf8"/>
+    </linearGradient>
+    <linearGradient id="accentDiag-stk-dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.65"/>
+      <stop offset="50%" stop-color="#14b8a6" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0.55"/>
+    </linearGradient>
+    <linearGradient id="cardBg-stk-dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b111d"/>
+      <stop offset="100%" stop-color="#0f1727"/>
+    </linearGradient>
+    <radialGradient id="orbA-stk-dark" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orbB-stk-dark" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#818cf8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orbC-stk-dark" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#14b8a6" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#14b8a6" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid-stk-dark" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1e2e47" stroke-width="0.6" stroke-opacity="0.4"/>
+    </pattern></defs>
+  <rect x="6" y="6" width="988" height="294" rx="20" fill="url(#cardBg-stk-dark)" stroke="url(#accentDiag-stk-dark)" stroke-width="1.2"/>
+  <rect x="6" y="6" width="988" height="44" rx="20" fill="#0d1524"/>
+  <rect x="6" y="34" width="988" height="16" fill="#0d1524"/>
+  <line x1="6" y1="50" x2="994" y2="50" stroke="#1e2e47" stroke-width="1"/>
+  <text x="30" y="34" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15.5" font-weight="800" fill="#f1f5f9">Engineering Stack</text>
+  <text x="172" y="34" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#8b9bb4">·  Portfolio &amp; project-weighted capabilities</text>
+  <text x="970" y="33" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" font-weight="700" fill="#22d3ee">&gt; stack.scan</text>
+  
+  <text x="30" y="87" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="600" fill="#cbd5e1">Python · PyTorch · FastAPI · Qiskit</text>
+  <rect x="348" y="74" width="500" height="18" rx="9" fill="#152033"/>
+  <rect x="348" y="74" width="470.0" height="18" rx="9" fill="#22d3ee" fill-opacity="0.9">
+    <animate attributeName="fill-opacity" values="0.72;0.98;0.72" dur="2.80s" repeatCount="indefinite"/>
+  </rect>
+  <text x="862" y="87.5" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" font-weight="700" fill="#22d3ee">94%</text>
+  <text x="970" y="87.5" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10.2" font-weight="600" fill="#586882">AI / QML</text>
+  <text x="30" y="123" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="600" fill="#cbd5e1">TypeScript · React 19 · Node.js · Express</text>
+  <rect x="348" y="110" width="500" height="18" rx="9" fill="#152033"/>
+  <rect x="348" y="110" width="450.0" height="18" rx="9" fill="#14b8a6" fill-opacity="0.9">
+    <animate attributeName="fill-opacity" values="0.72;0.98;0.72" dur="3.05s" repeatCount="indefinite"/>
+  </rect>
+  <text x="862" y="123.5" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" font-weight="700" fill="#14b8a6">90%</text>
+  <text x="970" y="123.5" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10.2" font-weight="600" fill="#586882">Full-Stack</text>
+  <text x="30" y="159" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="600" fill="#cbd5e1">C / C++ · ESP32 · Arduino · Web Serial</text>
+  <rect x="348" y="146" width="500" height="18" rx="9" fill="#152033"/>
+  <rect x="348" y="146" width="430.0" height="18" rx="9" fill="#818cf8" fill-opacity="0.9">
+    <animate attributeName="fill-opacity" values="0.72;0.98;0.72" dur="3.30s" repeatCount="indefinite"/>
+  </rect>
+  <text x="862" y="159.5" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" font-weight="700" fill="#818cf8">86%</text>
+  <text x="970" y="159.5" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10.2" font-weight="600" fill="#586882">IoT / HW</text>
+  <text x="30" y="195" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="600" fill="#cbd5e1">Java 21 · JavaParser AST · Maven</text>
+  <rect x="348" y="182" width="500" height="18" rx="9" fill="#152033"/>
+  <rect x="348" y="182" width="420.0" height="18" rx="9" fill="#a78bfa" fill-opacity="0.9">
+    <animate attributeName="fill-opacity" values="0.72;0.98;0.72" dur="3.55s" repeatCount="indefinite"/>
+  </rect>
+  <text x="862" y="195.5" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" font-weight="700" fill="#a78bfa">84%</text>
+  <text x="970" y="195.5" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10.2" font-weight="600" fill="#586882">Analysis</text>
+  <text x="30" y="231" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="600" fill="#cbd5e1">Kubernetes (Kind) · Docker · PostgreSQL</text>
+  <rect x="348" y="218" width="500" height="18" rx="9" fill="#152033"/>
+  <rect x="348" y="218" width="390.0" height="18" rx="9" fill="#34d399" fill-opacity="0.9">
+    <animate attributeName="fill-opacity" values="0.72;0.98;0.72" dur="3.80s" repeatCount="indefinite"/>
+  </rect>
+  <text x="862" y="231.5" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" font-weight="700" fill="#34d399">78%</text>
+  <text x="970" y="231.5" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10.2" font-weight="600" fill="#586882">Cloud / Ops</text>
+  <text x="30" y="267" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="600" fill="#cbd5e1">MongoDB · MySQL · PHP · SHA-256 / Ed25519</text>
+  <rect x="348" y="254" width="500" height="18" rx="9" fill="#152033"/>
+  <rect x="348" y="254" width="370.0" height="18" rx="9" fill="#fbbf24" fill-opacity="0.9">
+    <animate attributeName="fill-opacity" values="0.72;0.98;0.72" dur="4.05s" repeatCount="indefinite"/>
+  </rect>
+  <text x="862" y="267.5" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" font-weight="700" fill="#fbbf24">74%</text>
+  <text x="970" y="267.5" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10.2" font-weight="600" fill="#586882">Data / Sec</text>
+  <line x1="30" y1="286" x2="970" y2="286" stroke="#1e2e47" stroke-opacity="0.5" stroke-width="0.8"/>
+</svg>

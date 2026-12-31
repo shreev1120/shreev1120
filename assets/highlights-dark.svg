@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="224" viewBox="0 0 1000 224" role="img" aria-label="Current highlights">
+  <defs>
+    
+    <linearGradient id="accent-hl-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="50%" stop-color="#14b8a6"/>
+      <stop offset="100%" stop-color="#818cf8"/>
+    </linearGradient>
+    <linearGradient id="accentDiag-hl-dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.65"/>
+      <stop offset="50%" stop-color="#14b8a6" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0.55"/>
+    </linearGradient>
+    <linearGradient id="cardBg-hl-dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b111d"/>
+      <stop offset="100%" stop-color="#0f1727"/>
+    </linearGradient>
+    <radialGradient id="orbA-hl-dark" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orbB-hl-dark" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#818cf8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orbC-hl-dark" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#14b8a6" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#14b8a6" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid-hl-dark" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1e2e47" stroke-width="0.6" stroke-opacity="0.4"/>
+    </pattern>
+    <style>
+      @keyframes floatSoft-hl-dark { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-3px); } }
+      .card-0-hl-dark { animation: floatSoft-hl-dark 5.2s ease-in-out infinite; }
+      .card-1-hl-dark { animation: floatSoft-hl-dark 5.8s ease-in-out 0.6s infinite; }
+      .card-2-hl-dark { animation: floatSoft-hl-dark 6.4s ease-in-out 1.2s infinite; }
+    </style>
+  </defs>
+  <rect x="6" y="6" width="988" height="212" rx="20" fill="url(#cardBg-hl-dark)" stroke="url(#accentDiag-hl-dark)" stroke-width="1.2"/>
+  <text x="26" y="33" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10.5" font-weight="700" letter-spacing="2" fill="#22d3ee">HIGHLIGHTS · CURRENT CUT</text>
+  <text x="974" y="33" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10" fill="#586882">03 FEATURED TRACKS</text>
+  
+  <g class="card-0-hl-dark">
+    <rect x="24" y="48" width="304" height="156" rx="16" fill="#0d1524" stroke="#1f4e63" stroke-opacity="0.7" stroke-width="1.2"/>
+    <rect x="24" y="48" width="304" height="4" rx="2" fill="#22d3ee"/>
+    <text x="44" y="76" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="9.5" font-weight="700" letter-spacing="1.4" fill="#22d3ee">PUBLISHED PATENT · TRL 4</text>
+    <text x="44" y="106" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18.5" font-weight="800" fill="#f1f5f9">Hybrid QML Zero-Day IDS</text>
+    <text x="44" y="130" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" fill="#8b9bb4">Qiskit 4-qubit + PyTorch autoencoder</text>
+    <text x="44" y="148" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" fill="#8b9bb4">fused via 15-D MLP arbiter (NSL-KDD).</text>
+    <rect x="44" y="160" width="184" height="22" rx="11" fill="#101a2d" stroke="#22d3ee" stroke-opacity="0.45" stroke-width="0.9"/>
+    <text x="136" y="175" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10.2" font-weight="700" fill="#22d3ee">0.892 AUC · 92.1% Prec.</text>
+    <text x="44" y="196" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="9.5" fill="#586882">IPO App No. 202641115414 · Oct 2026</text>
+  </g>
+  <g class="card-1-hl-dark">
+    <rect x="348" y="48" width="304" height="156" rx="16" fill="#0d1524" stroke="#1f4e63" stroke-opacity="0.7" stroke-width="1.2"/>
+    <rect x="348" y="48" width="304" height="4" rx="2" fill="#14b8a6"/>
+    <text x="368" y="76" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="9.5" font-weight="700" letter-spacing="1.4" fill="#14b8a6">QUANTUM &amp; AI PRODUCTS</text>
+    <text x="368" y="106" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18.5" font-weight="800" fill="#f1f5f9">QFallback &amp; Nikora PWA</text>
+    <text x="368" y="130" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" fill="#8b9bb4">Classical surrogate fallback for VQE</text>
+    <text x="368" y="148" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" fill="#8b9bb4">&amp; EN/TA/HI MSME accounting AI.</text>
+    <rect x="368" y="160" width="184" height="22" rx="11" fill="#101a2d" stroke="#14b8a6" stroke-opacity="0.45" stroke-width="0.9"/>
+    <text x="460" y="175" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10.2" font-weight="700" fill="#14b8a6">~2.77x Speedup · Ed25519</text>
+    <text x="368" y="196" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="9.5" fill="#586882">Active research &amp; live production</text>
+  </g>
+  <g class="card-2-hl-dark">
+    <rect x="672" y="48" width="304" height="156" rx="16" fill="#0d1524" stroke="#1f4e63" stroke-opacity="0.7" stroke-width="1.2"/>
+    <rect x="672" y="48" width="304" height="4" rx="2" fill="#818cf8"/>
+    <text x="692" y="76" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="9.5" font-weight="700" letter-spacing="1.4" fill="#818cf8">SYSTEMS &amp; EMBEDDED IOT</text>
+    <text x="692" y="106" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18.5" font-weight="800" fill="#f1f5f9">WindIoT &amp; PatGuard CLI</text>
+    <text x="692" y="130" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" fill="#8b9bb4">Sensor-less ESP32 turbine controller</text>
+    <text x="692" y="148" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" fill="#8b9bb4">&amp; Java 21 GoF AST static analyser.</text>
+    <rect x="692" y="160" width="184" height="22" rx="11" fill="#101a2d" stroke="#818cf8" stroke-opacity="0.45" stroke-width="0.9"/>
+    <text x="784" y="175" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10.2" font-weight="700" fill="#818cf8">10ms Probe · 0.982 F1</text>
+    <text x="692" y="196" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="9.5" fill="#586882">Bridging hardware, ASTs &amp; cloud</text>
+  </g>
+</svg>

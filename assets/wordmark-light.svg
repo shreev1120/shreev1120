@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="172" viewBox="0 0 1000 172" role="img" aria-label="SHREE VIGNESH animated ASCII terminal banner">
+  <defs>
+    
+    <linearGradient id="accent-wm-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0891b2"/>
+      <stop offset="50%" stop-color="#0d9488"/>
+      <stop offset="100%" stop-color="#4f46e5"/>
+    </linearGradient>
+    <linearGradient id="accentDiag-wm-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0891b2" stop-opacity="0.65"/>
+      <stop offset="50%" stop-color="#0d9488" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#4f46e5" stop-opacity="0.55"/>
+    </linearGradient>
+    <linearGradient id="cardBg-wm-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f8fbff"/>
+    </linearGradient>
+    <radialGradient id="orbA-wm-light" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0891b2" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#0891b2" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orbB-wm-light" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#4f46e5" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#4f46e5" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orbC-wm-light" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0d9488" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#0d9488" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid-wm-light" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#cfe0f0" stroke-width="0.6" stroke-opacity="0.4"/>
+    </pattern>
+    <linearGradient id="scan-wm-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0891b2" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#0891b2" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#0891b2" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="clip-wm-light">
+      <rect x="6" y="6" width="988" height="160" rx="18"/>
+    </clipPath>
+    <style>
+      @keyframes blink-wm-light { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+      @keyframes sweep-wm-light { 0% { transform: translateX(-340px); } 100% { transform: translateX(1040px); } }
+      .cursor-wm-light { animation: blink-wm-light 1.1s step-end infinite; }
+      .beam-wm-light { animation: sweep-wm-light 5.2s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <rect x="6" y="6" width="988" height="160" rx="18" fill="url(#cardBg-wm-light)"/>
+  <g clip-path="url(#clip-wm-light)">
+    <rect x="6" y="6" width="988" height="34" fill="#f0f6fc"/>
+    <line x1="6" y1="40" x2="994" y2="40" stroke="#cfe0f0" stroke-width="1"/>
+    <circle cx="30" cy="23" r="5.5" fill="#ff5f56"/>
+    <circle cx="48" cy="23" r="5.5" fill="#ffbd2e"/>
+    <circle cx="66" cy="23" r="5.5" fill="#27c93f"/>
+    <text x="500" y="27" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" font-weight="600" fill="#475569">shreev1120@github:~$ ./wordmark.sh --name &quot;K. Shree Vignesh&quot;</text>
+
+    <text x="500" y="70.0" text-anchor="middle" xml:space="preserve" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.2" font-weight="700" fill="url(#accent-wm-light)">███████╗██╗  ██╗██████╗ ███████╗███████╗    ██╗   ██╗██╗ ██████╗ ███╗   ██╗███████╗███████╗██╗  ██╗</text><text x="500" y="83.5" text-anchor="middle" xml:space="preserve" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.2" font-weight="700" fill="url(#accent-wm-light)">██╔════╝██║  ██║██╔══██╗██╔════╝██╔════╝    ██║   ██║██║██╔════╝ ████╗  ██║██╔════╝██╔════╝██║  ██║</text><text x="500" y="97.0" text-anchor="middle" xml:space="preserve" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.2" font-weight="700" fill="url(#accent-wm-light)">███████╗███████║██████╔╝█████╗  █████╗      ██║   ██║██║██║  ███╗██╔██╗ ██║█████╗  ███████╗███████║</text><text x="500" y="110.5" text-anchor="middle" xml:space="preserve" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.2" font-weight="700" fill="url(#accent-wm-light)">╚════██║██╔══██║██╔══██╗██╔══╝  ██╔══╝      ╚██╗ ██╔╝██║██║   ██║██║╚██╗██║██╔══╝  ╚════██║██╔══██║</text><text x="500" y="124.0" text-anchor="middle" xml:space="preserve" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.2" font-weight="700" fill="url(#accent-wm-light)">███████║██║  ██║██║  ██║███████╗███████╗     ╚████╔╝ ██║╚██████╔╝██║ ╚████║███████╗███████║██║  ██║</text><text x="500" y="137.5" text-anchor="middle" xml:space="preserve" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.2" font-weight="700" fill="url(#accent-wm-light)">╚══════╝╚═╝  ╚═╝╚═╝  ╚═╝╚══════╝╚══════╝      ╚═══╝  ╚═╝ ╚═════╝ ╚═╝  ╚═══╝╚══════╝╚══════╝╚═╝  ╚═╝</text>
+    <rect class="beam-wm-light" x="0" y="42" width="240" height="122" fill="url(#scan-wm-light)"/>
+  </g>
+  <rect x="6" y="6" width="988" height="160" rx="18" fill="none" stroke="url(#accentDiag-wm-light)" stroke-width="1.3"/>
+  <text x="30" y="154" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10.5" fill="#64748b">status: <tspan fill="#059669">ready</tspan>  ·  focus: quantum-classical ML, full-stack &amp; IoT</text>
+  <rect class="cursor-wm-light" x="422" y="144" width="7" height="12" rx="1" fill="#0891b2"/>
+  <text x="970" y="154" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10.5" fill="#64748b">vit vellore · m.tech (int.) 2024–2029</text>
+</svg>

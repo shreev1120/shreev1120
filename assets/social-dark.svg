@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="112" viewBox="0 0 1000 112" role="img" aria-label="Contact links card">
+  <defs>
+    <linearGradient id="accent-soc-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="50%" stop-color="#14b8a6"/>
+      <stop offset="100%" stop-color="#818cf8"/>
+    </linearGradient>
+    <linearGradient id="accentDiag-soc-dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.65"/>
+      <stop offset="50%" stop-color="#14b8a6" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0.55"/>
+    </linearGradient>
+    <linearGradient id="cardBg-soc-dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b111d"/>
+      <stop offset="100%" stop-color="#0f1727"/>
+    </linearGradient>
+    <radialGradient id="orbA-soc-dark" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orbB-soc-dark" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#818cf8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orbC-soc-dark" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#14b8a6" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#14b8a6" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid-soc-dark" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1e2e47" stroke-width="0.6" stroke-opacity="0.4"/>
+    </pattern></defs>
+  <rect x="6" y="6" width="988" height="100" rx="20" fill="url(#cardBg-soc-dark)" stroke="url(#accentDiag-soc-dark)" stroke-width="1.2"/>
+  <rect x="26" y="22" width="225" height="68" rx="15" fill="#0d1524" stroke="#22d3ee" stroke-opacity="0.55" stroke-width="1.2"/><circle cx="48" cy="56" r="5" fill="#22d3ee"/><text x="64" y="47" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="9.5" font-weight="700" letter-spacing="1.4" fill="#22d3ee">GITHUB</text><text x="64" y="70" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#f1f5f9">@shreev1120</text><rect x="267" y="22" width="225" height="68" rx="15" fill="#0d1524" stroke="#14b8a6" stroke-opacity="0.55" stroke-width="1.2"/><circle cx="289" cy="56" r="5" fill="#14b8a6"/><text x="305" y="47" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="9.5" font-weight="700" letter-spacing="1.4" fill="#14b8a6">PORTFOLIO</text><text x="305" y="70" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#f1f5f9">shree-portfolio</text><rect x="508" y="22" width="225" height="68" rx="15" fill="#0d1524" stroke="#818cf8" stroke-opacity="0.55" stroke-width="1.2"/><circle cx="530" cy="56" r="5" fill="#818cf8"/><text x="546" y="47" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="9.5" font-weight="700" letter-spacing="1.4" fill="#818cf8">LINKEDIN</text><text x="546" y="70" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#f1f5f9">Shree Vignesh K</text><rect x="749" y="22" width="225" height="68" rx="15" fill="#0d1524" stroke="#a78bfa" stroke-opacity="0.55" stroke-width="1.2"/><circle cx="771" cy="56" r="5" fill="#a78bfa"/><text x="787" y="47" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="9.5" font-weight="700" letter-spacing="1.4" fill="#a78bfa">EMAIL</text><text x="787" y="70" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#f1f5f9">shreevigneshk00</text>
+</svg>

@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="320" viewBox="0 0 1000 320" role="img" aria-label="Featured projects reel">
+  <defs>
+    <linearGradient id="accent-reel-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0891b2"/>
+      <stop offset="50%" stop-color="#0d9488"/>
+      <stop offset="100%" stop-color="#4f46e5"/>
+    </linearGradient>
+    <linearGradient id="accentDiag-reel-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0891b2" stop-opacity="0.65"/>
+      <stop offset="50%" stop-color="#0d9488" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#4f46e5" stop-opacity="0.55"/>
+    </linearGradient>
+    <linearGradient id="cardBg-reel-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f8fbff"/>
+    </linearGradient>
+    <radialGradient id="orbA-reel-light" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0891b2" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#0891b2" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orbB-reel-light" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#4f46e5" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#4f46e5" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orbC-reel-light" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0d9488" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#0d9488" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid-reel-light" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#cfe0f0" stroke-width="0.6" stroke-opacity="0.4"/>
+    </pattern></defs>
+  <rect x="6" y="6" width="988" height="308" rx="20" fill="url(#cardBg-reel-light)" stroke="url(#accentDiag-reel-light)" stroke-width="1.2"/>
+  <rect x="6" y="6" width="988" height="44" rx="20" fill="#f0f6fc"/>
+  <rect x="6" y="34" width="988" height="16" fill="#f0f6fc"/>
+  <line x1="6" y1="50" x2="994" y2="50" stroke="#cfe0f0" stroke-width="1"/>
+  <text x="30" y="34" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12.5" font-weight="800" letter-spacing="1.2" fill="#0891b2">PROJECTS.LIST</text>
+  <text x="158" y="34" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#64748b">./projects.sh --featured (6 of 11 case studies)</text>
+  <text x="970" y="34" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10.5" font-weight="700" fill="#475569">11 SHIPPED</text>
+  
+  <g>
+    <rect x="26" y="68" width="464" height="66" rx="14" fill="#f0f6fc" stroke="#cfe0f0" stroke-width="1"/>
+    <rect x="26" y="80" width="3.5" height="42" rx="2" fill="#0891b2"/>
+    <text x="44" y="96" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.6" font-weight="700" fill="#0f172a">zero-day-attack-detection  (IDS)</text>
+    <text x="44" y="116" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.3" fill="#475569">Qiskit · PyTorch · React</text>
+    <rect x="310" y="82" width="66" height="19" rx="9.5" fill="#eff6fc" stroke="#0891b2" stroke-opacity="0.55" stroke-width="0.9"/>
+    <text x="343" y="95" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="9" font-weight="800" fill="#0891b2">PATENT</text>
+    <text x="376" y="118" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10.2" font-weight="700" fill="#334155">0.892 ROC-AUC</text>
+    <circle cx="448" cy="101" r="18" fill="none" stroke="#e2ecf5" stroke-width="3.2"/><circle cx="448" cy="101" r="18" fill="none" stroke="#0891b2" stroke-width="3.2" stroke-linecap="round" stroke-dasharray="108.6 113.1" transform="rotate(-90 448 101)"/>
+    <text x="448" y="105" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="9.5" font-weight="800" fill="#0f172a">96</text>
+  </g>
+  <g>
+    <rect x="510" y="68" width="464" height="66" rx="14" fill="#f0f6fc" stroke="#cfe0f0" stroke-width="1"/>
+    <rect x="510" y="80" width="3.5" height="42" rx="2" fill="#0d9488"/>
+    <text x="528" y="96" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.6" font-weight="700" fill="#0f172a">vernacular  (Nikora MSME PWA)</text>
+    <text x="528" y="116" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.3" fill="#475569">FastAPI · Gemini · OCR</text>
+    <rect x="794" y="82" width="66" height="19" rx="9.5" fill="#eff6fc" stroke="#0d9488" stroke-opacity="0.55" stroke-width="0.9"/>
+    <text x="827" y="95" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="9" font-weight="800" fill="#0d9488">LIVE</text>
+    <text x="860" y="118" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10.2" font-weight="700" fill="#334155">EN / TA / HI</text>
+    <circle cx="932" cy="101" r="18" fill="none" stroke="#e2ecf5" stroke-width="3.2"/><circle cx="932" cy="101" r="18" fill="none" stroke="#0d9488" stroke-width="3.2" stroke-linecap="round" stroke-dasharray="104.0 113.1" transform="rotate(-90 932 101)"/>
+    <text x="932" y="105" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="9.5" font-weight="800" fill="#0f172a">92</text>
+  </g>
+  <g>
+    <rect x="26" y="148" width="464" height="66" rx="14" fill="#f0f6fc" stroke="#cfe0f0" stroke-width="1"/>
+    <rect x="26" y="160" width="3.5" height="42" rx="2" fill="#4f46e5"/>
+    <text x="44" y="176" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.6" font-weight="700" fill="#0f172a">windiot</text>
+    <text x="44" y="196" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.3" fill="#475569">ESP32 · Web Serial · React</text>
+    <rect x="310" y="162" width="66" height="19" rx="9.5" fill="#eff6fc" stroke="#4f46e5" stroke-opacity="0.55" stroke-width="0.9"/>
+    <text x="343" y="175" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="9" font-weight="800" fill="#4f46e5">IOT</text>
+    <text x="376" y="198" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10.2" font-weight="700" fill="#334155">10 ms Probe</text>
+    <circle cx="448" cy="181" r="18" fill="none" stroke="#e2ecf5" stroke-width="3.2"/><circle cx="448" cy="181" r="18" fill="none" stroke="#4f46e5" stroke-width="3.2" stroke-linecap="round" stroke-dasharray="99.5 113.1" transform="rotate(-90 448 181)"/>
+    <text x="448" y="185" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="9.5" font-weight="800" fill="#0f172a">88</text>
+  </g>
+  <g>
+    <rect x="510" y="148" width="464" height="66" rx="14" fill="#f0f6fc" stroke="#cfe0f0" stroke-width="1"/>
+    <rect x="510" y="160" width="3.5" height="42" rx="2" fill="#7c3aed"/>
+    <text x="528" y="176" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.6" font-weight="700" fill="#0f172a">patguard</text>
+    <text x="528" y="196" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.3" fill="#475569">Java 21 · JavaParser AST</text>
+    <rect x="794" y="162" width="66" height="19" rx="9.5" fill="#eff6fc" stroke="#7c3aed" stroke-opacity="0.55" stroke-width="0.9"/>
+    <text x="827" y="175" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="9" font-weight="800" fill="#7c3aed">CLI</text>
+    <text x="860" y="198" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10.2" font-weight="700" fill="#334155">0.982 Dev F1</text>
+    <circle cx="932" cy="181" r="18" fill="none" stroke="#e2ecf5" stroke-width="3.2"/><circle cx="932" cy="181" r="18" fill="none" stroke="#7c3aed" stroke-width="3.2" stroke-linecap="round" stroke-dasharray="106.3 113.1" transform="rotate(-90 932 181)"/>
+    <text x="932" y="185" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="9.5" font-weight="800" fill="#0f172a">94</text>
+  </g>
+  <g>
+    <rect x="26" y="228" width="464" height="66" rx="14" fill="#f0f6fc" stroke="#cfe0f0" stroke-width="1"/>
+    <rect x="26" y="240" width="3.5" height="42" rx="2" fill="#059669"/>
+    <text x="44" y="256" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.6" font-weight="700" fill="#0f172a">surrgoatemodel  (QFallback)</text>
+    <text x="44" y="276" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.3" fill="#475569">Qiskit 2.x · Aer · Pydantic</text>
+    <rect x="310" y="242" width="66" height="19" rx="9.5" fill="#eff6fc" stroke="#059669" stroke-opacity="0.55" stroke-width="0.9"/>
+    <text x="343" y="255" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="9" font-weight="800" fill="#059669">QUANTUM</text>
+    <text x="376" y="278" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10.2" font-weight="700" fill="#334155">2.77x Speedup</text>
+    <circle cx="448" cy="261" r="18" fill="none" stroke="#e2ecf5" stroke-width="3.2"/><circle cx="448" cy="261" r="18" fill="none" stroke="#059669" stroke-width="3.2" stroke-linecap="round" stroke-dasharray="101.8 113.1" transform="rotate(-90 448 261)"/>
+    <text x="448" y="265" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="9.5" font-weight="800" fill="#0f172a">90</text>
+  </g>
+  <g>
+    <rect x="510" y="228" width="464" height="66" rx="14" fill="#f0f6fc" stroke="#cfe0f0" stroke-width="1"/>
+    <rect x="510" y="240" width="3.5" height="42" rx="2" fill="#d97706"/>
+    <text x="528" y="256" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.6" font-weight="700" fill="#0f172a">ffcs  (VIT FFCS Agent)</text>
+    <text x="528" y="276" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.3" fill="#475569">React · Express · MongoDB</text>
+    <rect x="794" y="242" width="66" height="19" rx="9.5" fill="#eff6fc" stroke="#d97706" stroke-opacity="0.55" stroke-width="0.9"/>
+    <text x="827" y="255" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="9" font-weight="800" fill="#d97706">LIVE</text>
+    <text x="860" y="278" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10.2" font-weight="700" fill="#334155">0% Clash Rate</text>
+    <circle cx="932" cy="261" r="18" fill="none" stroke="#e2ecf5" stroke-width="3.2"/><circle cx="932" cy="261" r="18" fill="none" stroke="#d97706" stroke-width="3.2" stroke-linecap="round" stroke-dasharray="107.4 113.1" transform="rotate(-90 932 261)"/>
+    <text x="932" y="265" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="9.5" font-weight="800" fill="#0f172a">95</text>
+  </g>
+</svg>

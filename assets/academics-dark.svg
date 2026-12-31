@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="206" viewBox="0 0 1000 206" role="img" aria-label="Academic GPA trend and grade credits">
+  <defs>
+    
+    <linearGradient id="accent-acad-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="50%" stop-color="#14b8a6"/>
+      <stop offset="100%" stop-color="#818cf8"/>
+    </linearGradient>
+    <linearGradient id="accentDiag-acad-dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.65"/>
+      <stop offset="50%" stop-color="#14b8a6" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0.55"/>
+    </linearGradient>
+    <linearGradient id="cardBg-acad-dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b111d"/>
+      <stop offset="100%" stop-color="#0f1727"/>
+    </linearGradient>
+    <radialGradient id="orbA-acad-dark" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orbB-acad-dark" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#818cf8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orbC-acad-dark" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#14b8a6" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#14b8a6" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid-acad-dark" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1e2e47" stroke-width="0.6" stroke-opacity="0.4"/>
+    </pattern>
+    <linearGradient id="area-acad-dark" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0.02"/>
+    </linearGradient>
+  </defs>
+  <rect x="6" y="6" width="988" height="194" rx="20" fill="url(#cardBg-acad-dark)" stroke="url(#accentDiag-acad-dark)" stroke-width="1.2"/>
+  <text x="30" y="34" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10.5" font-weight="700" letter-spacing="1.8" fill="#22d3ee">ACADEMIC TRAJECTORY · VIT VELLORE</text>
+  <text x="30" y="54" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" font-weight="700" fill="#f1f5f9">CGPA 9.30 <tspan font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" font-weight="500" fill="#8b9bb4">(Peak 9.53 · M.Tech Integrated SWE · 2024–2029)</tspan></text>
+
+  <!-- Gridlines -->
+  <line x1="56" y1="90" x2="544" y2="90" stroke="#1e2e47" stroke-dasharray="3 4" stroke-width="0.8"/>
+  <line x1="56" y1="128" x2="544" y2="128" stroke="#1e2e47" stroke-dasharray="3 4" stroke-width="0.8"/>
+  <line x1="56" y1="166" x2="544" y2="166" stroke="#1e2e47" stroke-width="1"/>
+  <polygon points="80,166 80.0,113.7 190.0,143.8 300.0,119.2 410.0,95.5 520.0,113.7 520,166" fill="url(#area-acad-dark)"/>
+  <polyline points="80.0,113.7 190.0,143.8 300.0,119.2 410.0,95.5 520.0,113.7" fill="none" stroke="url(#accent-acad-dark)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="80.0" cy="113.7" r="5.5" fill="#0b111d" stroke="#22d3ee" stroke-width="2.5"/><text x="80.0" y="101.7" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" font-weight="700" fill="#f1f5f9">9.33</text><text x="80.0" y="182" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10" fill="#8b9bb4">Fall '24</text><circle cx="190.0" cy="143.8" r="5.5" fill="#0b111d" stroke="#22d3ee" stroke-width="2.5"/><text x="190.0" y="131.8" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" font-weight="700" fill="#f1f5f9">9.00</text><text x="190.0" y="182" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10" fill="#8b9bb4">Win '25</text><circle cx="300.0" cy="119.2" r="5.5" fill="#0b111d" stroke="#22d3ee" stroke-width="2.5"/><text x="300.0" y="107.2" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" font-weight="700" fill="#f1f5f9">9.27</text><text x="300.0" y="182" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10" fill="#8b9bb4">Fall '25</text><circle cx="410.0" cy="95.5" r="5.5" fill="#0b111d" stroke="#22d3ee" stroke-width="2.5"/><text x="410.0" y="83.5" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" font-weight="700" fill="#f1f5f9">9.53</text><text x="410.0" y="182" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10" fill="#8b9bb4">Win '26</text><circle cx="520.0" cy="113.7" r="5.5" fill="#0b111d" stroke="#22d3ee" stroke-width="2.5"/><text x="520.0" y="101.7" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" font-weight="700" fill="#f1f5f9">9.33</text><text x="520.0" y="182" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10" fill="#8b9bb4">Fall '26</text>
+
+  <line x1="578" y1="30" x2="578" y2="176" stroke="#1e2e47" stroke-width="1" stroke-dasharray="4 4"/>
+  <text x="610" y="42" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10.5" font-weight="700" letter-spacing="1.6" fill="#14b8a6">CREDITS BY GRADE · 125.5 TOTAL</text>
+  <text x="610" y="92" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" font-weight="600" fill="#cbd5e1">S Grade</text><rect x="682" y="80" width="240" height="15" rx="7.5" fill="#152033"/><rect x="682" y="80" width="164.6" height="15" rx="7.5" fill="#22d3ee"/><text x="932" y="92" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" font-weight="700" fill="#22d3ee">48</text><text x="610" y="125" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" font-weight="600" fill="#cbd5e1">A Grade</text><rect x="682" y="113" width="240" height="15" rx="7.5" fill="#152033"/><rect x="682" y="113" width="228.0" height="15" rx="7.5" fill="#14b8a6"/><text x="932" y="125" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" font-weight="700" fill="#14b8a6">66.5</text><text x="610" y="158" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" font-weight="600" fill="#cbd5e1">B Grade</text><rect x="682" y="146" width="240" height="15" rx="7.5" fill="#152033"/><rect x="682" y="146" width="37.7" height="15" rx="7.5" fill="#818cf8"/><text x="932" y="158" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" font-weight="700" fill="#818cf8">11</text>
+  <text x="610" y="182" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10" fill="#586882">CBSE 12th: 91.6% (2024) · CBSE 10th: 89.8% (2022)</text>
+</svg>
